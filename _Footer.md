@@ -1,2 +1,2 @@
 
-Spoiler: UnitOs 2 coming soon.
+Spoiler: UnitOs 2 published! https://github.com/GitHubResourceServer/UnitOs2/releases
